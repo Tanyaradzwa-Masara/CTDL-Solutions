@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Support | CTDL Solutions</title>
+  <link rel="stylesheet" href="privacy-style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>Support Center</h1>
+    <p>We're here to help — choose your support option below</p>
+  </header>
+
+  <main class="policy-container">
+    <section>
+      <h2>📩 General Inquiries</h2>
+      <p>Need general information about CTDL Solutions? Email us at:</p>
+      <p><strong><a href="mailto:info@ctdlsolutions.org">info@ctdlsolutions.org</a></strong></p>
+    </section>
+
+    <section>
+      <h2>🛠️ Technical Assistance</h2>
+      <p>If you're experiencing issues with our website or services, contact:</p>
+      <p><strong><a href="mailto:support@ctdlsolutions.org">support@ctdlsolutions.org</a></strong></p>
+    </section>
+
+    <section>
+      <h2>📞 Phone Support</h2>
+      <p>Reach our team during office hours (Mon–Fri, 9:00–18:00):</p>
+      <p><strong>+27 83 261 5511</strong></p>
+      <p><strong>+27 83 776 9630</strong></p>
+    </section>
+
+    <section>
+      <h2>💬 WhatsApp Support</h2>
+      <p>Click to start a chat with us directly on WhatsApp:</p>
+      <a href="https://wa.me/27832615511" class="btn btn-support">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </section>
+
+    <section>
+      <h2>📚 Frequently Asked Questions</h2>
+      <p>Looking for answers? Our <strong>FAQ section</strong> covers common topics about our services, pricing, and onboarding.</p>
+      <a href="#faq" class="btn btn-primary">Go to FAQ</a>
+    </section>
+
+    <section id="faq">
+      <h3>Frequently Asked Questions</h3>
+      <div class="faq-item">
+        <h4>What services does CTDL Solutions provide?</h4>
+        <p>We provide consulting in youth development, SRHR, project management, monitoring and evaluation, and more. Visit our <a href="CTDL_Sol.html#services">services section</a> for a full list.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How do I request a quote?</h4>
+        <p>You can use our <a href="CTDL_Sol.html">contact form section</a> or email us directly with your project details.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Can I meet with your team in person?</h4>
+        <p>Yes, by appointment. We're based in Johannesburg and happy to schedule meetings with clients and partners.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 CTDL Solutions. All rights reserved.</p>
+  </footer>
+
+  <button id="topBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+  <script>
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = () => {
+      topBtn.style.display = window.scrollY > 100 ? "block" : "none";
+    };
+    topBtn.onclick = () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script> 

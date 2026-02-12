@@ -1,0 +1,164 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f8fb;
+    color: #333;
+    overflow-x: hidden;
+  }
+  
+  /* Links */
+  a {
+    color: #4A90E2;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+    color: #3172b7;
+  }
+  
+  /* Header */
+  .header {
+    background: linear-gradient(to right, #4A90E2, #357ABD);
+    color: #fff;
+    padding: 3rem 1rem;
+    text-align: center;
+    animation: slideFadeDown 1s ease-out;
+  }
+  
+  .header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .header p {
+    font-size: 1.1rem;
+  }
+  
+  /* Main Container */
+  .policy-container {
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    animation: fadeInUp 1.2s ease forwards;
+  }
+  
+  .policy-container section {
+    margin-bottom: 2.5rem;
+    position: relative;
+  }
+  
+  .policy-container h2 {
+    font-size: 1.7rem;
+    margin-bottom: 0.8rem;
+    color: #2c3e50;
+    position: relative;
+    padding-left: 15px;
+  }
+  
+  .policy-container h2::before {
+    content: "▌";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #4A90E2;
+    font-weight: bold;
+  }
+  
+  .policy-container p, .policy-container ul {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #444;
+  }
+  
+  .policy-container ul {
+    padding-left: 1.8rem;
+    list-style: disc;
+  }
+  
+  /* Divider */
+  .policy-container section:not(:last-child)::after {
+    content: "";
+    display: block;
+    margin-top: 1.5rem;
+    border-bottom: 1px solid #ddd;
+    opacity: 0.4;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #2C3E50;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    margin-top: 4rem;
+  }
+  
+  /* Scroll-to-top Button */
+  #topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #4A90E2;
+    color: white;
+    padding: 0.7rem 1rem;
+    border-radius: 50px;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+    transition: background 0.3s ease;
+  }
+  
+  #topBtn:hover {
+    background-color: #357ABD;
+  }
+  
+  /* Animations */
+  @keyframes slideFadeDown {
+    from {
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .header h1 {
+      font-size: 2.2rem;
+    }
+    .policy-container {
+      padding: 1.5rem;
+    }
+  }
+  
